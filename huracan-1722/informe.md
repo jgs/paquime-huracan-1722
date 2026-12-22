@@ -1,6 +1,6 @@
 # El huracán de octubre de 1722: ¿una sola tormenta de Tenerife a Huelva?
 
-22 de diciembre de 2026 · [Textos originales](transcripciones.md) · [Los testigos](datos/testigos.csv) · [Las horas](datos/horas.csv) · [Vídeo](../videos/huracan-1722.mp4)
+22 de diciembre de 2026 · [Textos originales](transcripciones.md) · [Los testigos](datos/testigos.csv) · [Las horas](datos/horas.csv) · [Vídeo](../videos/huracan-1722.mp4?raw=true)
 
 *Informe preparado con Claude, la inteligencia artificial de Anthropic. Ningún especialista lo ha revisado todavía.*
 

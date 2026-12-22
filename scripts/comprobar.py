@@ -157,7 +157,7 @@ def enlaces():
     rotos = []
     for md in sorted(RAIZ.rglob("*.md")):
         for destino in re.findall(r"\]\(([^)\s]+)\)", md.read_text(encoding="utf-8")):
-            if not re.match(r"[a-z]+:|#", destino) and not (md.parent / destino.split("#")[0]).exists():
+            if not re.match(r"[a-z]+:|#", destino) and not (md.parent / re.split(r"[?#]", destino)[0]).exists():
                 rotos.append(f"{md.relative_to(RAIZ)} -> {destino}")
     comprueba("los enlaces entre archivos del repositorio funcionan", not rotos, "; ".join(rotos) or "todos")
 

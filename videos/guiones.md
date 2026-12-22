@@ -4,7 +4,7 @@ La narración completa de los dos vídeos. La voz es sintética, generada con El
 
 ## Yo los vi
 
-[Vídeo](paquime.mp4) · [subtítulos](paquime.srt)
+[Vídeo](paquime.mp4?raw=true) · [subtítulos](paquime.srt)
 
 **0:01 · Arranque**
 
@@ -40,7 +40,7 @@ Pero la voz sigue ahí, entre cuentas y recibos, cuatro siglos y medio después.
 
 ## El Viento Grande
 
-[Vídeo](huracan-1722.mp4) · [subtítulos](huracan-1722.srt)
+[Vídeo](huracan-1722.mp4?raw=true) · [subtítulos](huracan-1722.srt)
 
 **0:01 · Arranque**
 

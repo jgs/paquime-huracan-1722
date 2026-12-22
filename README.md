@@ -6,8 +6,10 @@ Aquí están los vídeos, los informes, las transcripciones, los datos y lo que 
 
 | Yo los vi | El Viento Grande |
 | :---: | :---: |
-| [![Las ruinas de Paquimé en un grabado de 1854, con el título «Yo los vi»](videos/paquime.jpg)](videos/paquime.mp4) | [![Mapa del Atlántico con el título «El Viento Grande»](videos/huracan-1722.jpg)](videos/huracan-1722.mp4) |
-| [Vídeo, 3 min 13 s](videos/paquime.mp4) · [subtítulos](videos/paquime.srt) | [Vídeo, 3 min 45 s](videos/huracan-1722.mp4) · [subtítulos](videos/huracan-1722.srt) |
+| [![Las ruinas de Paquimé en un grabado de 1854, con el título «Yo los vi»](videos/paquime.jpg)](videos/paquime.mp4?raw=true) | [![Mapa del Atlántico con el título «El Viento Grande»](videos/huracan-1722.jpg)](videos/huracan-1722.mp4?raw=true) |
+| [Descargar el vídeo, 3 min 13 s](videos/paquime.mp4?raw=true) · [subtítulos](videos/paquime.srt) | [Descargar el vídeo, 3 min 45 s](videos/huracan-1722.mp4?raw=true) · [subtítulos](videos/huracan-1722.srt) |
+
+*GitHub no reproduce vídeos en la página. Al pulsar una portada se descarga el archivo, de unos 60 MB.*
 
 ## 1. Un testigo en Paquimé
 

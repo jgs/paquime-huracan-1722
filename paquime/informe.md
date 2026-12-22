@@ -1,6 +1,6 @@
 # Un testigo en Paquimé: el relato escondido en un cuaderno de Sevilla
 
-22 de diciembre de 2026 · [Transcripción literal](transcripcion.md) · [Los 27 datos, uno a uno](datos/comprobacion-27-datos.csv) · [Vídeo](../videos/paquime.mp4)
+22 de diciembre de 2026 · [Transcripción literal](transcripcion.md) · [Los 27 datos, uno a uno](datos/comprobacion-27-datos.csv) · [Vídeo](../videos/paquime.mp4?raw=true)
 
 *Informe preparado con Claude, la inteligencia artificial de Anthropic. Ningún especialista lo ha revisado todavía.*
 
