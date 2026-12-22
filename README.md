@@ -91,6 +91,7 @@ python3 scripts/comprobar.py
 | [huracan-1722](huracan-1722) | Informe, textos originales, datos e imágenes |
 | [scripts](scripts) | El programa que repite las cuentas |
 | [FUENTES.md](FUENTES.md) | De dónde sale cada imagen y qué se puede hacer con ella |
+| [LICENSE](LICENSE) | La licencia de los textos y los datos |
 
 ## In English
 
@@ -98,7 +99,15 @@ python3 scripts/comprobar.py
 
 **The 1722 hurricane.** On 25 October 1722 a hurricane devastated Tenerife. The next morning a violent storm struck the Algarve and Huelva, 1,300 km away. Timed accounts from both ends, plus two Dutch witnesses we have not seen cited (letters from Portimão and the log of the warship Rossem at Cádiz), suggest a single storm. We put that at 75–80%. A ship's log from the night in between could settle it.
 
-Nothing here has been reviewed by a specialist. Corrections are welcome.
+Nothing here has been reviewed by a specialist. Corrections are welcome. Texts and data are licensed under CC BY 4.0; the videos are not.
+
+## Licencia y cómo citarlo
+
+Los informes, las transcripciones, los datos y los mapas se pueden reutilizar con la licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), citando así:
+
+> Anxo (@jgs), «Dos hallazgos en papeles viejos: Paquimé y el huracán de 1722», GitHub, diciembre de 2026. https://github.com/jgs/paquime-huracan-1722
+
+Los vídeos se pueden ver y enlazar, pero no llevan licencia abierta: para volver a subirlos o cortarlos hay que pedir permiso. Las imágenes de manuscritos y libros tienen las condiciones de cada archivo, que están en [FUENTES.md](FUENTES.md).
 
 ---
 

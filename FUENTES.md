@@ -33,6 +33,7 @@ Además de los documentos de arriba:
 
 ## Textos, tablas y vídeos
 
-Todavía no llevan licencia. Antes de publicar el repositorio hay que decidir con cuál se comparten.
+- **Informes, transcripciones, traducciones, tablas, mapas y programa:** licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Se pueden reutilizar citando a Anxo (@jgs), enlazando este repositorio e indicando los cambios. El texto completo está en [LICENSE](LICENSE).
+- **Vídeos, con su narración, sus portadas y sus subtítulos:** todos los derechos reservados. Se pueden ver y enlazar. Para volver a subirlos, cortarlos o usarlos en otro trabajo hay que pedir permiso a Anxo (@jgs).
 
 No están aquí los libros y artículos modernos que se citan: solo los enlaces. Tampoco los manuscritos enteros, que se consultan en las webs de cada biblioteca.
