@@ -14,6 +14,18 @@ Los he leído todos en la imagen de la página y conservo la ortografía. Las tr
 
 El comienzo del relato en el manuscrito de Sevilla, imagen 313.
 
+**Garachico, 25 de octubre.** Carta de Manuel Milán Camacho al obispo, del 27 de octubre. Universidad de Salamanca, [Ms. 1704](https://gredos.usal.es/handle/10366/140020), hoja 459. Desarrollo las abreviaturas.
+
+> Doy quenta a V. S. I. como el Domingo 25 del corriente a las tres de la tarde passo por este lugar un huracan tan recio, que no ay memoria de otro semejante el qual duro poco mas de hora y media, y hizo notables estragos sin riesgo de persona alguna. El tiempo parecia sur, ya noroeste, ya norte y todo era rebuelto.
+
+**La Orotava, 25 de octubre.** Carta de Martín Bucaille al obispo, del 27 de octubre. El mismo manuscrito, hoja 461.
+
+> No sabre decir a V. S. I. que viento causo la tempestad, porque en lo poco que duro, casi todos los Generales se vieron combatir, soplando mas recio, el oeste, de donde no ay memoria, en personas ancianas, que se aia visto ventar con tal vigor.
+
+**Santa Cruz de Tenerife, 25 de octubre.** Informe del obispo Lucas Conejero, del 25 de noviembre. El mismo manuscrito, hoja 513. Es un borrador con tachaduras; una nota al margen añade que, según noticias, hubo variedad en los vientos.
+
+> \[…\] se vio figurado un dia de Juicio en el corto espacio de un quarto de hora el Domingo 25 de octubre de este año \[…\] despues de las doce comenzo el viento sueste, entre levante y sur, y se fue aumentando con tal furia que a las tres, vino a romper en borrasca con un huracan violento. \[…\] de once embarcaciones que estavan en el puerto se perdieron las nueve y uno de los varcos cargado, y en todas perecieron nueve Personas \[…\]
+
 **Las siete islas, octubre.** The Weekly Journal: or, Saturday’s Post, Londres, 22 de diciembre de 1722 (2 de enero de 1723 en España), p. 1275.
 
 > Our Merchants have Advice from the Canaries, that they had a violent Hurricane which passed through the Seven Islands in October last.

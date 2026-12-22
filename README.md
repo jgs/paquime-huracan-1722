@@ -57,7 +57,7 @@ El 25 de octubre de 1722, por la tarde, un huracán arrasó Tenerife. A la maña
 | Hubo temporales terribles en Tenerife el 25 de octubre de 1722, y en el Algarve y Huelva el 26 | Segura |
 | Fueron una sola tormenta | Entre el 75 y el 80 %. Falta un barco que estuviera a mitad de camino |
 | Nadie los había unido con datos | En torno al 85 % |
-| Fue un ciclón tropical | Posible, sin demostrar |
+| Fue un ciclón tropical | Posible, sin demostrar. Con el viento de Garachico [corregido](huracan-1722/informe.md#correcciones), una borrasca grande gana peso |
 
 Los porcentajes son estimaciones nuestras, no cálculos. **Ningún especialista lo ha revisado todavía.**
 

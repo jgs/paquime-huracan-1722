@@ -19,7 +19,7 @@ El capitán holandés Gerrit Heijman lo pasó en Portimão, en el Algarve. Escri
 | Un temporal como no se recordaba arrasó Tenerife el 25 de octubre | Segura | Lo cuentan once testimonios de aquellos años, entre ellos el obispo, el cabildo, el cónsul de Francia y varios vecinos. La noticia llegó hasta un periódico de Londres |
 | Otro viento muy violento dañó el Algarve, Ayamonte y la costa de Huelva el 26 | Segura | Siete noticias de origen distinto, una de ellas con las horas. Además, un barco anclado en Cádiz apuntó un temporal esa misma mañana |
 | Fue una sola tormenta | Probable, entre el 75 y el 80 % | Cuadran las horas, el rumbo y el giro del viento, también en Cádiz. Falta un testigo a mitad de camino |
-| Su centro pasó cerca de los dos sitios | Posible, sin decidir | En Cádiz el viento giró en una sola mañana. Encaja con un centro que pasó cerca de Ayamonte, pero también con el frente de una borrasca más grande |
+| Su centro pasó cerca de los dos sitios | Posible, menos claro que antes | En Cádiz el viento giró en una sola mañana. Encaja con un centro que pasó cerca de Ayamonte, pero también con el frente de una borrasca más grande. En Tenerife ya no hay señal de un centro que cruzara la isla (ver [Correcciones](#correcciones)) |
 | Fue un ciclón tropical | Posible, sin demostrar | No hay presión ni viento medidos, y entonces se llamaba huracán a cualquier viento muy violento |
 | Nadie había unido los dos desastres | Probable, en torno al 85 % | No lo hace ninguno de los trabajos que he mirado, ni sobre Canarias ni sobre Huelva. Quedan tres por leer |
 
@@ -49,7 +49,7 @@ Para llegar de un sitio a otro en ese tiempo hacen falta de 60 a 100 kilómetros
 
 ## Qué cuentan los testigos
 
-Según el informe del obispo, en Canarias murieron al menos doce personas y quince barcos acabaron hundidos o en tierra.
+Según el informe del obispo, en Canarias murieron al menos trece personas y quince barcos acabaron hundidos o en tierra.
 
 **Canarias, 25 de octubre**
 
@@ -58,8 +58,8 @@ Según el informe del obispo, en Canarias murieron al menos doce personas y quin
 | La Orotava | Bandadas de grajos, polvo rojo que baja de la cumbre, vientos de todas partes, rayos y diluvio. Casas hundidas con gente dentro | [Un jesuita](https://archive.org/details/A331252/page/n314) que lo vivió |
 | La Orotava | El viento entra del sudoeste, parte pinos y castaños y abre barrancos nuevos. La gente lo llama «el Viento Grande» | José de Anchieta y Alarcón, en su diario |
 | La Orotava | Pelean casi todos los vientos, y el del oeste es el más fuerte. No bastarán 600.000 tejas para los arreglos | Martín Bucaille, clérigo |
-| Garachico | El viento parece del sur, luego del nordeste, luego del norte. No hay heridos | Uno de los curas |
-| Santa Cruz | Sopla del sudeste y crece hasta romper en huracán. Se pierden nueve de los once barcos y mueren nueve personas de uno de ellos. Las olas pasan por encima del castillo | El obispo Lucas Conejero |
+| Garachico | El viento parece del sur, «ya noroeste, ya norte, y todo era rebuelto». No hay heridos | Manuel Milán Camacho, uno de los curas, en [su carta del 27 de octubre](https://gredos.usal.es/handle/10366/140020) |
+| Santa Cruz | Sopla del sudeste y crece hasta romper en huracán. Lo peor pasa en un cuarto de hora. Se pierden nueve de los once barcos y mueren nueve personas en total. Las olas pasan por encima del castillo | El obispo Lucas Conejero |
 | Puerto de la Cruz | El viento sopla hacia el mar y aparta las olas de las casas | El obispo |
 | La Gomera | Veinte casas y seis ermitas arruinadas, cuatro barcos en tierra | El obispo |
 | La Palma | Dos barcos grandes, a tierra | El obispo |
@@ -67,7 +67,7 @@ Según el informe del obispo, en Canarias murieron al menos doce personas y quin
 | Las siete islas | Un huracán violento pasó por todas en octubre. Lo cuentan los comerciantes | [Un periódico de Londres](https://babel.hathitrust.org/cgi/pt?id=osu.32435051461234&seq=323), en diciembre |
 | Tenerife | Daños del huracán del 25 de octubre | El cónsul de Francia, Étienne Porlier, el 10 de noviembre. Solo he visto [el resumen del archivo francés](https://francearchives.gouv.fr/fr/facomponent/98c2d89e1d719d1edd0c27384f1de741daf81413) |
 
-El jesuita, el cónsul y el periódico de Londres los he encontrado aparte. Los demás están en el libro de [José Miguel Rodríguez Yanes](https://www.academia.edu/126067809/Hambre_extranjeros_y_conflictividad_en_Canarias_entre_1700_1735_crisis_y_antecedentes_del_s_XVII) (2024), páginas 158 a 163. Allí salen también el acta del cabildo del día 26, el fraile Joan García, el compendio anónimo, el comerciante Bernardo Valois y el naturalista Louis Feuillée.
+El jesuita, el cónsul y el periódico de Londres los he encontrado aparte. Las cartas de Garachico y La Orotava y el informe del obispo los he leído después [en el manuscrito](https://gredos.usal.es/handle/10366/140020). Todos los demás, y también estos, están en el libro de [José Miguel Rodríguez Yanes](https://www.academia.edu/126067809/Hambre_extranjeros_y_conflictividad_en_Canarias_entre_1700_1735_crisis_y_antecedentes_del_s_XVII) (2024), páginas 158 a 163. Allí salen también el acta del cabildo del día 26, el fraile Joan García, el compendio anónimo, el comerciante Bernardo Valois y el naturalista Louis Feuillée.
 
 **Algarve, Huelva y Sevilla, 26 de octubre**
 
@@ -118,9 +118,9 @@ La anotación del Rossem del lunes 26 de octubre de 1722. En la cuarta línea se
 ## Por qué parece la misma tormenta
 
 - **Las horas cuadran.** Unos 77 kilómetros por hora es ir deprisa, pero hay casos: Lorenzo avanzaba [a 65](https://www.nhc.noaa.gov/archive/2019/al13/al132019.public.039.shtml) cerca de las Azores en 2019 y el gran huracán de Nueva Inglaterra de 1938, [a 76](https://www.weather.gov/okx/1938HurricaneMeteorology).
-- **El viento giró en Tenerife como gira alrededor de un centro.** En La Orotava empezó del sudoeste y el más fuerte fue el del oeste. En Garachico, a 24 kilómetros, les pareció del sur, luego del nordeste y luego del norte: el giro contrario. Es lo que se espera a un lado y a otro de un centro pequeño que pasa entre los dos. El Teide también tuerce el viento y el cura dice que todo andaba revuelto, así que lo doy solo como indicio.
+- **El viento de Tenerife encaja con el de Cádiz.** En La Orotava empezó del sudoeste y el más fuerte fue el del oeste. En Garachico, a 24 kilómetros, pareció del sur, «ya noroeste, ya norte». En Santa Cruz empezó del sudeste. Si el cura los nombra en orden, el viento giró en el mismo sentido en los dos pueblos, y también en Cádiz. Es lo que se espera si el centro pasa por el noroeste, o si pasa un frente. No es seguro, porque «ya… ya…» también puede querer decir que cambiaba a ratos, y el Teide tuerce el viento. Lo que no hay es señal de un centro pequeño que pasara entre los dos pueblos, como decía la primera versión de este informe.
 - **El viento giró también en Cádiz.** Esa mañana fue del sudeste al sur, al sudoeste y al oessudoeste. Así gira en los sitios que quedan a la derecha de un centro en marcha. Uno que fuera de Tenerife a Ayamonte a 77 kilómetros por hora pasaría a unos 125 de Cádiz, y el giro duraría unas cinco horas. El cuaderno da los vientos en ese orden, pero sin horas.
-- **Fue corta y estrecha.** Lo peor duró entre hora y media y cuatro horas en cada sitio. A esa velocidad, la zona de viento violento mediría de 100 a 300 kilómetros. Las borrascas grandes de invierno suelen castigar un mismo lugar muchas más horas.
+- **Fue corta y estrecha.** Lo peor duró entre hora y media y cuatro horas en casi todos los sitios que dan la duración; en Santa Cruz, el obispo habla de un cuarto de hora. A esa velocidad, la zona de viento violento mediría de 100 a 300 kilómetros. Las borrascas grandes de invierno suelen castigar un mismo lugar muchas más horas.
 - **El daño se apaga hacia el este en los dos extremos.** En Canarias fue terrible en Tenerife y La Gomera, y mucho menor en Gran Canaria, Lanzarote y Fuerteventura. En la Península fue terrible en el Algarve y Ayamonte, y casi nada en Sevilla.
 - **En Huelva sopló hacia Portugal**, es decir, desde el este o el sudeste. Así sopla por delante de una borrasca que llega del sudoeste. [Un estudio de 1886](https://archive.org/details/descripcinfisic02tarigoog/page/n267/mode/1up) cuenta que los temporales de esa costa empiezan justo cuando el levante gira al sudeste.
 - **El mal tiempo empezó casi a la vez en los dos extremos.** En La Orotava el viento del sur crecía desde el 23, y Cádiz estaba revuelto desde ese día. El Rossem, que aún navegaba frente a Huelva, ya apuntó chubascos y relámpagos el 22. Encaja con un solo sistema, aunque más con una borrasca grande que con un ciclón pequeño.
@@ -130,7 +130,7 @@ Las lecturas del viento y del tamaño son mías. Debería revisarlas un climató
 
 ## Qué más pudo ser
 
-- **Una borrasca grande y rápida, con un frente muy activo.** Es la alternativa más seria. El viento del sur llevaba dos días creciendo en La Orotava, y en Cádiz el tiempo estaba revuelto desde esos mismos días. Un frente puede barrer Canarias una tarde y Huelva a la mañana siguiente. Seguiría siendo una sola tormenta, pero su centro no habría pasado por allí. En contra están los vientos «de todas partes» y lo poco que duró. Cádiz no lo decide, porque un frente también hace girar el viento en pocas horas.
+- **Una borrasca grande y rápida, con un frente muy activo.** Es la alternativa más seria, y gana peso con el viento de Garachico corregido. El viento del sur llevaba dos días creciendo en La Orotava, y en Cádiz el tiempo estaba revuelto desde esos mismos días. Un frente puede barrer Canarias una tarde y Huelva a la mañana siguiente. Seguiría siendo una sola tormenta, pero su centro no habría pasado por allí. En contra están los vientos «de todas partes» y lo poco que duró. Cádiz no lo decide, porque un frente también hace girar el viento en pocas horas.
 - **Dos tormentas seguidas.** Sin un testigo a mitad de camino no se puede excluir. Aun así sería mucha casualidad: cada sitio recordaba ese viento como uno de los peores, y no llegan a separarlos 24 horas. Los temporales tampoco eran cosa de todos los días: en el cuaderno del Rossem, el del 26 es el único entre el 23 de octubre y el 4 de noviembre.
 - **El efecto de las montañas.** En La Orotava el viento caía desde la cumbre, y eso pudo multiplicar su fuerza, como pasó con [Delta en 2005](https://www.ub.edu/geocrit/sn/sn-267.htm). Explica por qué el valle sufrió tanto, pero no lo de Huelva.
 
@@ -197,6 +197,16 @@ Las cartas de Faro guardan un testimonio de otro desastre. El 26 de enero de 172
 
 Es un testimonio menor de [un terremoto conocido](https://en.wikipedia.org/wiki/1722_Algarve_earthquake). Heijman no lo vivió, porque llegó a Faro el 22 de enero. Tampoco he mirado a fondo si alguien ha citado ya la carta.
 
+## Correcciones
+
+**23 de diciembre de 2026. El viento de Garachico.** La primera versión decía, siguiendo el libro de Rodríguez Yanes, que el viento fue del sur, del nordeste y del norte. La carta original dice «noroeste». Lo vio una persona que revisó este trabajo por su cuenta y lo publicó en X, y lo he comprobado en la imagen del manuscrito. Cambia lo siguiente:
+
+- Se cae el argumento de que el viento giró al revés en La Orotava y en Garachico, que era la señal de un centro pequeño.
+- La unión de los dos desastres no dependía de ese dato. Mantengo la estimación entre el 75 y el 80 %.
+- La borrasca grande gana peso frente al ciclón pequeño.
+
+Al leer el informe del obispo han salido otras dos: los nueve muertos de Santa Cruz son de todos los barcos, no de uno solo, y los muertos que cuenta en las islas suman trece, no doce. El vídeo dice «al menos doce», que sigue siendo cierto. No usa el viento de Garachico.
+
 ## Fuentes
 
 **De la época o cercanas**
@@ -205,7 +215,7 @@ Es un testimonio menor de [un terremoto conocido](https://en.wikipedia.org/wiki/
 - [Libro de varias noticias](https://archive.org/details/A331215/page/n112) de Sevilla, Universidad de Sevilla, A 331/215, hoja 54.
 - [Gazeta de Lisboa, 1721 a 1726](https://archive.org/details/gazetade-lisboa-1721-n-01a-n-05), Archivo Municipal de Lisboa.
 - Bernardo Valois, comerciante del Puerto de la Orotava, muerto en 1727: sus memorias, en Agustín Guimerá Ravina, [Dios, clan y negocio](https://mdc.ulpgc.es/files/original/cfe8c9cd3e2fbd6149bd39f7b8973bd19b0cee60.pdf#page=116) (2005), pp. 76 y 122.
-- Cartas de Garachico y La Orotava e informe del obispo Conejero, del 25 de noviembre de 1722: Universidad de Salamanca, Ms. 1704, hojas 459 a 464 y 513 a 517. Los conozco por Rodríguez Yanes, igual que el acta del cabildo, el diario de Anchieta, el compendio anónimo y Feuillée.
+- Cartas de Garachico y La Orotava e informe del obispo Conejero, del 25 de noviembre de 1722: Universidad de Salamanca, [Ms. 1704](https://gredos.usal.es/handle/10366/140020), hojas 459 a 465 y 513 a 517. La de Garachico está en las hojas 459 y 460; la de Martín Bucaille, en la 461 y la 463. Leídos en la imagen. Por Rodríguez Yanes conozco el acta del cabildo, el diario de Anchieta, el compendio anónimo y Feuillée.
 - Viera y Clavijo, [Noticias de la historia general de las Islas de Canaria](https://archive.org/details/noticiasdelahis01clavgoog/page/n38), I (1772), pp. 9-10.
 - Juan Agustín de Mora Negro, [Huelva ilustrada](https://babel.hathitrust.org/cgi/pt?id=ucm.5327133354&seq=233) (1762), p. 151. La copia [Amador de los Ríos](https://archive.org/details/huelva00amad/page/466/mode/1up) (1891), p. 466.
 - The Weekly Journal: or, Saturday’s Post, Londres, del [8](https://babel.hathitrust.org/cgi/pt?id=osu.32435051461234&seq=311) y del [22 de diciembre de 1722](https://babel.hathitrust.org/cgi/pt?id=osu.32435051461234&seq=323), pp. 1263 y 1275.
